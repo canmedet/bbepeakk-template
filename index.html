@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinevia — Film ve Dizi Portalı HTML Şablonu</title>
+  <meta name="description" content="Cinevia: film ve dizi siteleri için açık kaynak, karanlık temalı HTML/CSS/JS şablonu.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home" data-nav="home">
+  <a class="sr-only" href="#content">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Kenar menü"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content" id="content">
+        <h1 class="sr-only">Cinevia — Film ve Dizi Portalı</h1>
+        <section class="hero" id="hero" aria-label="Öne çıkanlar"></section>
+
+        <div class="tabs" data-tabs role="tablist">
+          <button class="on" type="button" data-tab="t-genel" role="tab" aria-selected="true">Genel Bakış</button>
+          <button type="button" data-tab="t-alfabe" role="tab">Alfabeye Göre Tüm Diziler</button>
+          <button type="button" data-tab="t-kanal" role="tab">Kanallar</button>
+        </div>
+        <div class="tab-pane on" id="t-genel"><div class="carousel"><div class="track"></div></div></div>
+        <div class="tab-pane" id="t-alfabe"><div class="genre-chips"></div><div class="grid"></div></div>
+        <div class="tab-pane" id="t-kanal"><div class="promo-row"></div></div>
+
+        <div class="notice" id="vip-notice">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m3 8 4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>
+          <div><b>VIP Üyelik</b><span>Reklamsız, 4K ve ilk erişim avantajlarıyla izlemek için <a href="kayit.html?vip=1" style="color:var(--accent)">VIP üye ol</a>.</span></div>
+          <button class="x" type="button" aria-label="Duyuruyu kapat"><svg class="ic" style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+
+        <section class="sec"><div class="sec-h"><h2>Gelecek Dizi Fragmanları</h2><a class="more" href="takvim.html">Yayın takvimi <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a></div><div class="stories" id="stories"></div></section>
+
+        <section class="sec" id="continue">
+          <div class="cta-box" style="margin-bottom:18px"><div><h3>İzlemeye Devam Et</h3><p>Kaldığın yerden devam et; ilerlemen bu cihazda saklanır.</p></div><a class="btn" href="profil.html#gecmis">İzleme Geçmişi</a></div>
+          <div class="carousel"><div class="track wides"></div></div>
+        </section>
+
+        <section class="sec"><div class="sec-h"><h2>Son Eklenen Filmler</h2><a class="more" href="kesfet.html?tur=film&sira=yeni">Tümünü gör <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a></div><div class="grid" id="latest"></div><nav class="pager" id="latest-pager" aria-label="Sayfalama"></nav></section>
+
+        <section class="sec">
+          <a class="promo" href="kesfet.html?tur=dizi&sira=puan" data-ids="got,chernobyl,dark,blackmirror,crown,westworld,ozark,hotd" style="min-height:220px">
+            <div class="bg"></div>
+            <h3>İzlemeye Değer<br>Efsane Diziler</h3><p>IMDb puanı en yüksek, herkesin konuştuğu diziler tek bir listede.</p><span class="btn sm" style="align-self:flex-start">Listeyi Keşfet</span>
+          </a>
+        </section>
+
+        <section class="sec"><div class="sec-h"><h2>Öne Çıkan Koleksiyonlar</h2><a class="more" href="koleksiyonlar.html">Tüm koleksiyonlar <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a></div><div class="grid lg" id="cols"></div></section>
+
+        <section class="sec promo-row">
+          <a class="promo" href="kesfet.html?platform=Netflix" data-ids="dahmer,crown,dark,ozark,1899,moneyheist,blackmirror,dahmer"><div class="bg"></div><h3>Netflix Dizileri</h3><p>Platformun en çok izlenen yapımları altyazılı ve dublaj seçenekleriyle.</p><span class="btn sm" style="align-self:flex-start">Göz At</span></a>
+          <a class="promo" href="kesfet.html?q=Oldboy" data-ids="oldboy,thelma,enemy,her,moon,elephant,musaranas,split"><div class="bg"></div><h3>Dünya Sineması</h3><p>Kore, İskandinav ve İspanyol sinemasından seçilmiş farklı hikâyeler.</p><span class="btn sm" style="align-self:flex-start">Göz At</span></a>
+        </section>
+
+        <section class="sec"><div class="sec-h"><h2>Sinema Dünyasından Haberler</h2><a class="more" href="haberler.html">Tüm haberler <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a></div><div class="news-grid" id="newsrow"></div></section>
+
+        <section class="seo">
+          <h2>Cinevia ile film ve dizi keşfet</h2>
+          <div class="clip"><p>Cinevia, film ve dizi portalları için geliştirilmiş açık kaynaklı bir HTML/CSS/JavaScript şablonudur. Kenar menü, üst navigasyon, öne çıkan slayt alanı, fragman hikâyeleri, koleksiyonlar, yayın takvimi, forum ve kullanıcı profili gibi bir yayın portalında ihtiyaç duyulan tüm sayfa şablonlarını içerir.</p><p style="margin-top:10px">Şablon herhangi bir sunucu veya derleme aracı gerektirmez; dosyaları açmanız yeterlidir. Örnek veriler <code>js/data.js</code> dosyasında tutulur ve kendi API’nize kolayca bağlanabilir. Renk teması tek bir CSS değişkeni (<code>--accent</code>) üzerinden değiştirilebilir; kullanıcı menüsündeki renk seçici ile canlı olarak denenebilir.</p><p style="margin-top:10px">Bu sayfadaki tüm başlıklar, görseller ve açıklamalar yalnızca tasarımı göstermek amacıyla kullanılmıştır. Gerçek bir projede yalnızca yayın hakkına sahip olduğunuz içerikleri kullanmalısınız.</p></div>
+          <button type="button">Devamını oku</button>
+        </section>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

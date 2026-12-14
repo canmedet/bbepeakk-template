@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keşfet — Cinevia</title>
+  <meta name="description" content="Film ve dizileri türe, yıla, puana ve platforma göre filtreleyin.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kesfet" data-nav="kesfet">
+  <a class="sr-only" href="#content">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Kenar menü"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content" id="content">
+        <div class="page-h" id="kh"></div>
+        <form class="filter-bar" id="filters" role="search">
+          <input class="input" name="q" type="search" placeholder="Başlık ara..." aria-label="Başlık ara">
+          <select class="select" name="tur" aria-label="Yapım tipi"><option value="">Film &amp; Dizi</option><option value="film">Filmler</option><option value="dizi">Diziler</option></select>
+          <select class="select" name="g" aria-label="Tür"></select>
+          <select class="select" name="y" aria-label="Yıl"><option value="">Tüm Yıllar</option><option value="2020-2030">2020 ve sonrası</option><option value="2010-2019">2010 – 2019</option><option value="2000-2009">2000 – 2009</option><option value="old">2000 öncesi</option></select>
+          <select class="select" name="p" aria-label="Platform"></select>
+          <div style="display:flex;gap:10px"><select class="select" name="r" aria-label="Minimum puan"><option value="0">Tüm Puanlar</option><option value="7">7+ Puan</option><option value="8">8+ Puan</option></select><button class="btn ghost" type="reset" title="Filtreleri temizle">Temizle</button></div>
+        </form>
+        <div class="genre-chips" id="gchips"></div>
+        <div class="result-bar"><span id="kcount"></span>
+          <div style="display:flex;gap:10px;align-items:center"><select class="select" name="s" form="filters" aria-label="Sırala" style="height:36px;width:auto"><option value="pop">Popülerlik</option><option value="yeni">En yeni</option><option value="puan">En yüksek puan</option><option value="az">A – Z</option></select>
+          <div class="view-tg"><button type="button" data-v="grid" aria-label="Izgara görünümü"><svg class="ic" style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></button><button type="button" data-v="list" aria-label="Liste görünümü"><svg class="ic" style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></div>
+        </div>
+        <div class="grid" id="kgrid"></div>
+        <nav class="pager" id="kpager" aria-label="Sayfalama"></nav>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

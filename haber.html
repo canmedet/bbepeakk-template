@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haber — Cinevia</title>
+  <meta name="description" content="Haber detay sayfası.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="haber" data-nav="haber">
+  <a class="sr-only" href="#content">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Kenar menü"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content" id="content">
+        <div class="layout-2" style="margin-top:0">
+          <article class="article" id="art"></article>
+          <aside><div class="box"><h3>Bülten</h3><p style="color:var(--muted);font-size:13px;margin-bottom:12px">Haftalık özetimizi e-postana gönderelim.</p><form onsubmit="event.preventDefault();this.reset();UI.toast('Bültene abone oldun','mail')"><input class="input" type="email" required placeholder="E-posta adresin" aria-label="E-posta"><button class="btn block" style="margin-top:10px" type="submit">Abone Ol</button></form></div></aside>
+        </div>
+        <section class="sec"><div class="sec-h"><h2>İlgili Haberler</h2><a class="more" href="haberler.html">Tümü <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a></div><div class="news-grid" id="related"></div></section>
+        <section class="sec article" id="comments"></section>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

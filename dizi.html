@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dizi Detayı — Cinevia</title>
+  <meta name="description" content="Dizi detay sayfası şablonu.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dizi" data-nav="dizi">
+  <a class="sr-only" href="#content">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Kenar menü"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content" id="content">
+        <div class="crumbs" id="crumb"></div>
+        <section class="detail-hero" id="dh"></section>
+        <div class="layout-2">
+          <div>
+            <section class="sec" style="margin-top:0"><div class="sec-h"><h2>Bölümler</h2></div><div class="season-bar" id="seasons"></div><div class="ep-list" id="eps"></div></section>
+            <section class="sec"><div class="sec-h"><h2>Oyuncular</h2></div><div class="cast" id="cast"></div></section>
+            <section class="sec" id="comments"></section>
+          </div>
+          <aside>
+            <div class="box"><h3>Benzer Yapımlar</h3><div id="similar"></div></div>
+            <div class="box"><h3>Reklam Alanı</h3><div style="aspect-ratio:1;border:1px dashed var(--line-2);border-radius:8px;display:grid;place-items:center;color:var(--muted);font-size:12px">300 × 300</div></div>
+          </aside>
+        </div>
+        <section class="sec" id="more"><div class="sec-h"><h2>Bunları da Sevebilirsin</h2><a class="more" href="kesfet.html?tur=dizi">Tümü <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a></div><div class="carousel"><div class="track"></div></div></section>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

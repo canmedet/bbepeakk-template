@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İzle — Cinevia</title>
+  <meta name="description" content="Oynatıcı sayfası şablonu.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="izle" data-nav="">
+  <a class="sr-only" href="#content">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Kenar menü"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content" id="content">
+        <div class="crumbs" id="crumb"></div>
+        <div class="layout-2" style="margin-top:10px">
+          <div>
+            <div class="player" id="player"></div>
+            <div class="sources" id="sources"></div>
+            <div class="watch-bar" id="wbar"></div>
+            <div style="margin-top:22px" id="wt"></div>
+            <section class="sec" id="comments"></section>
+          </div>
+          <aside><div class="box"><h3 id="side-h"></h3><div id="side"></div></div></aside>
+        </div>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

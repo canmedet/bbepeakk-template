@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim — Cinevia</title>
+  <meta name="description" content="Bize ulaşın.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="iletisim" data-nav="iletisim">
+  <a class="sr-only" href="#content">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Kenar menü"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content" id="content">
+        <div class="page-h"><div><h1>İletişim</h1><p>Öneri, şikâyet veya iş birliği için bize yazın.</p></div></div>
+        <div class="contact">
+          <form class="box" id="cf" novalidate>
+            <div class="two">
+              <div class="field"><label for="ad">Ad Soyad</label><input class="input" id="ad" name="ad" autocomplete="name"><div class="err">Lütfen adınızı girin.</div></div>
+              <div class="field"><label for="eposta">E-posta</label><input class="input" id="eposta" name="eposta" type="email" autocomplete="email"><div class="err">Geçerli bir e-posta adresi girin.</div></div>
+            </div>
+            <div class="field"><label for="konu">Konu</label><select class="select" id="konu" name="konu"><option value="">Seçiniz</option><option>Öneri</option><option>Teknik sorun</option><option>Telif bildirimi</option><option>Reklam &amp; iş birliği</option></select><div class="err">Bir konu seçin.</div></div>
+            <div class="field"><label for="mesaj">Mesaj</label><textarea class="input" id="mesaj" name="mesaj"></textarea><div class="err">Mesaj en az 10 karakter olmalı.</div></div>
+            <button class="btn" type="submit">Mesajı Gönder</button>
+          </form>
+          <aside class="box">
+            <h3>İletişim Bilgileri</h3>
+            <div class="info-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><div><b>E-posta</b><span>iletisim@ornek-site.com</span></div></div>
+            <div class="info-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Adres</b><span>Örnek Mah. Şablon Cad. No: 1, İstanbul</span></div></div>
+            <div class="info-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Yanıt süresi</b><span>Hafta içi 24 saat içinde</span></div></div>
+          </aside>
+        </div>
+        <section class="sec" id="sss"><div class="sec-h"><h2>Sık Sorulan Sorular</h2></div>
+          <div class="box"><details><summary style="cursor:pointer;font-weight:600">Bu site gerçek içerik yayınlıyor mu?</summary><p style="color:var(--muted);margin-top:8px">Hayır. Cinevia bir HTML şablonudur; tüm içerikler örnek amaçlıdır.</p></details></div>
+          <div class="box"><details><summary style="cursor:pointer;font-weight:600">Şablonu kendi projemde kullanabilir miyim?</summary><p style="color:var(--muted);margin-top:8px">Evet, MIT lisansı ile ücretsiz olarak kullanabilir ve değiştirebilirsiniz.</p></details></div>
+          <div class="box"><details><summary style="cursor:pointer;font-weight:600">Tema rengini nasıl değiştiririm?</summary><p style="color:var(--muted);margin-top:8px">css/style.css içindeki --accent değişkenini değiştirin veya kullanıcı menüsündeki renk seçiciyi kullanın.</p></details></div>
+        </section>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
