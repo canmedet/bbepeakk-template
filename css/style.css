@@ -664,3 +664,10 @@ details summary::marker { color: var(--accent); }
 .sec .box + .box { margin-top: 10px; }
 .layout-2 > * { min-width: 0; }
 @media (max-width: 1080px) { .layout-2 { grid-template-columns: minmax(0, 1fr); } }
+/* dil seçici */
+.lang-tg { display: inline-flex; gap: 4px; padding: 3px; border-radius: 10px; background: var(--bg-3); }
+.lang-tg button, .dropdown .lang-tg button { width: auto; flex: 1; justify-content: center; height: 28px; padding: 0 12px; border-radius: 7px; font-size: 12px; font-weight: 600; color: var(--text-2); background: none; }
+.lang-tg button:hover, .dropdown .lang-tg button:hover { color: #fff; background: rgba(255,255,255,.06); }
+.lang-tg button.on, .dropdown .lang-tg button.on { background: var(--accent); color: #fff; }
+.dropdown .lang-tg { display: flex; }
+.footer .copy { align-items: center; }

@@ -6,13 +6,13 @@ No frameworks, build tools or servers — just open `index.html`.
 > ⚠️ **This is a UI template only.** It has no backend, database or real video. The player is a placeholder and
 > all titles, posters and descriptions are sample data used to showcase the design.
 
-![Home — Blue theme (default)](screenshots/home-blue.png)
+![Home — Blue theme (default)](screenshots/en/home-blue.png)
 
 ### Color themes
 
 | Red | Green | Purple |
 | :---: | :---: | :---: |
-| ![Red](screenshots/home-red.png) | ![Green](screenshots/home-green.png) | ![Purple](screenshots/home-purple.png) |
+| ![Red](screenshots/en/home-red.png) | ![Green](screenshots/en/home-green.png) | ![Purple](screenshots/en/home-purple.png) |
 
 Switch themes live from the color dots in the user menu (remembered in the browser). For your own color, edit `--accent` / `--accent-2` in `css/style.css` or add a new `body.theme-xxx` class.
 
@@ -20,9 +20,9 @@ Switch themes live from the color dots in the user menu (remembered in the brows
 
 | Series detail | Watch page |
 | :---: | :---: |
-| ![Series detail](screenshots/detail.png) | ![Watch page](screenshots/watch.png) |
+| ![Series detail](screenshots/en/detail.png) | ![Watch page](screenshots/en/watch.png) |
 | **Explore** | **Mobile** |
-| ![Explore](screenshots/explore.png) | <img src="screenshots/mobile.png" alt="Mobile" width="260"> |
+| ![Explore](screenshots/en/explore.png) | <img src="screenshots/en/mobile.png" alt="Mobile" width="260"> |
 
 ## Features
 
@@ -31,6 +31,7 @@ Switch themes live from the color dots in the user menu (remembered in the brows
 - **17 pages:** home, explore (filters + grid/list + pagination), trending, schedule + live TV, movie detail, series detail (seasons/episodes), watch page, collections, collection detail, news, article, forum, contact (validation), login, register (password strength), profile, 404
 - **Interactions:** notifications panel, user menu, watchlist / favorites, comments (spoiler blur, likes, replies), trailer modal, “lights off”, report issue, watch-together modal, toasts
 - **Accent themes:** blue (default), red, green, purple — switchable live from the user menu
+- **Two languages:** Turkish (default) and English — use the language switch in the user menu / footer, or the `?lang=en` parameter
 - **State** persisted in `localStorage` (login, lists, comments, theme, watched episodes)
 - **Responsive:** 1280 / 1080 / 760 px breakpoints, off-canvas sidebar on mobile
 - No external requests: inline SVG icons, data-URI favicon, system fonts
@@ -52,8 +53,9 @@ npx serve .      # or: python -m http.server
 | Accent color | `css/style.css` → `--accent`, `--accent-2` |
 | Menus | `MENU`, `MENU2`, `PLATFORM_MENU`, `TOPNAV` in `js/ui.js` |
 | Content | `js/data.js` |
+| Translations | `js/lang-en.js` |
 
-The UI language is Turkish; all strings live in the HTML files and `js/ui.js` / `js/pages.js`.
+The source strings are Turkish; English is provided by `js/i18n.js` + `js/lang-en.js` (exact-match dictionary plus pattern rules). Add another language by creating a `lang-xx.js` file with the same structure.
 
 ## License & notes
 - Code is **MIT** licensed — see [LICENSE](LICENSE).

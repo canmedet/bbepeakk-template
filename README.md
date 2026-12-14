@@ -6,13 +6,13 @@ Hiçbir framework, derleme aracı veya sunucu gerektirmez — dosyaları indirip
 > ⚠️ **Bu proje yalnızca bir arayüz şablonudur.** Backend, veritabanı veya gerçek video içermez. Oynatıcı alanı bir yer tutucudur;
 > tüm başlıklar, afişler ve açıklamalar yalnızca tasarımı göstermek için örnek veri olarak kullanılmıştır.
 
-![Anasayfa — Mavi tema (varsayılan)](screenshots/home-blue.png)
+![Anasayfa — Mavi tema (varsayılan)](screenshots/tr/home-blue.png)
 
 ### Renk temaları
 
 | Kırmızı | Yeşil | Mor |
 | :---: | :---: | :---: |
-| ![Kırmızı](screenshots/home-red.png) | ![Yeşil](screenshots/home-green.png) | ![Mor](screenshots/home-purple.png) |
+| ![Kırmızı](screenshots/tr/home-red.png) | ![Yeşil](screenshots/tr/home-green.png) | ![Mor](screenshots/tr/home-purple.png) |
 
 Tema, kullanıcı menüsündeki renk noktalarından canlı değiştirilir ve tarayıcıda hatırlanır. Kendi renginiz için `css/style.css` içindeki `--accent` / `--accent-2` değişkenlerini düzenleyin ya da `body.theme-xxx` sınıfıyla yeni bir tema ekleyin.
 
@@ -20,9 +20,9 @@ Tema, kullanıcı menüsündeki renk noktalarından canlı değiştirilir ve tar
 
 | Dizi detayı | İzleme sayfası |
 | :---: | :---: |
-| ![Dizi detayı](screenshots/detail.png) | ![İzleme sayfası](screenshots/watch.png) |
+| ![Dizi detayı](screenshots/tr/detail.png) | ![İzleme sayfası](screenshots/tr/watch.png) |
 | **Keşfet** | **Mobil** |
-| ![Keşfet](screenshots/explore.png) | <img src="screenshots/mobile.png" alt="Mobil" width="260"> |
+| ![Keşfet](screenshots/tr/explore.png) | <img src="screenshots/tr/mobile.png" alt="Mobil" width="260"> |
 
 ## Özellikler
 
@@ -31,6 +31,7 @@ Tema, kullanıcı menüsündeki renk noktalarından canlı değiştirilir ve tar
 - **17 sayfa:** anasayfa, keşfet (filtre + ızgara/liste görünümü + sayfalama), trendler, yayın takvimi + canlı TV, film detayı, dizi detayı (sezon/bölüm), izleme sayfası, koleksiyonlar, koleksiyon detayı, haberler, haber detayı, forum, iletişim (form doğrulama), giriş, kayıt (şifre gücü), profil, 404
 - **Etkileşimler:** bildirim paneli, kullanıcı menüsü, istek listesi / favoriler, yorumlar (spoiler gizleme, beğeni, yanıt), fragman modalı, “ışıkları kapat”, sorun bildir, birlikte izle modalı, toast bildirimleri
 - **Tema rengi:** mavi (varsayılan), kırmızı, yeşil, mor — kullanıcı menüsünden canlı değiştirilebilir
+- **İki dil:** Türkçe (varsayılan) ve İngilizce — kullanıcı menüsü / footer'daki dil seçici veya `?lang=en` parametresi
 - **Durum** tarayıcının `localStorage`'ında tutulur (giriş/çıkış, listeler, yorumlar, tema, izlenen bölümler)
 - **Duyarlı tasarım:** 1280 / 1080 / 760 px kırılımları, mobilde açılır kenar menü
 - Harici kaynak yok: ikonlar satır içi SVG, favicon data-URI, sistem fontları
@@ -54,6 +55,8 @@ cinevia-template/
 ├── css/style.css      # tüm tasarım sistemi (CSS değişkenleri, bileşenler, responsive)
 ├── js/icons.js        # satır içi SVG ikon seti (window.IC)
 ├── js/data.js         # örnek veri (window.DB) — kendi API'nizle değiştirin
+├── js/i18n.js         # hafif çeviri katmanı (dil seçimi, sözlük + kurallar)
+├── js/lang-en.js      # İngilizce sözlük
 ├── js/pages.js        # sayfaya özel scriptler (body[data-page])
 ├── js/ui.js           # sidebar, topbar, footer, bileşenler, modal, toast, localStorage
 ├── assets/img/        # örnek görseller
@@ -68,6 +71,7 @@ cinevia-template/
 | Vurgu rengi | `css/style.css` → `:root { --accent; --accent-2 }` (ör. `#ba0000`) |
 | Menü öğeleri | `js/ui.js` → `MENU`, `MENU2`, `PLATFORM_MENU`, `TOPNAV` |
 | İçerik | `js/data.js` → `titles`, `news`, `collections`, `forum` … |
+| Çeviriler | `js/lang-en.js` → `I.dict` (birebir metinler) ve `I.rules` (kalıplar); yeni dil için aynı yapıda `lang-xx.js` ekleyin |
 | Kenar menü genişliği / üst bar yüksekliği | `--side-w`, `--top-h`, `--maxw` |
 
 ### Gerçek veriye bağlamak

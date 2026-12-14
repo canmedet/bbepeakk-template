@@ -203,7 +203,8 @@
       (u ? '<div class="dropdown js-menu" role="menu"><div class="hd"><img src="' + D.avatars[u.av || 0] + '" alt=""><div><b>@' + esc(u.name) + '</b><div style="font-size:11.5px;color:var(--accent-2)">' + (u.vip ? 'VIP Üye' : 'Standart Üye') + '</div></div></div>' +
         '<a href="profil.html">' + IC.user + 'Profilim</a><a href="profil.html#liste">' + IC.bookmark + 'İstek Listem</a><a href="profil.html#favoriler">' + IC.heart + 'Favorilerim</a><a href="profil.html#ayarlar">' + IC.settings + 'Ayarlar</a>' +
         '<div style="padding:10px;border-top:1px solid var(--line);margin-top:6px"><div style="font-size:11px;color:var(--muted);margin-bottom:8px">Tema rengi</div><div class="theme-dots">' +
-        THEMES.map((t) => '<button type="button" data-theme="' + t[0] + '" style="background:' + t[1] + '" aria-label="' + t[2] + ' tema" title="' + t[2] + '"></button>').join('') + '</div></div>' +
+        THEMES.map((t) => '<button type="button" data-theme="' + t[0] + '" style="background:' + t[1] + '" aria-label="' + t[2] + ' tema" title="' + t[2] + '"></button>').join('') + '</div>' +
+        '<div style="font-size:11px;color:var(--muted);margin:12px 0 8px">Dil</div>' + LANG_TG + '</div>' +
         '<button type="button" class="js-logout">' + IC.logout + 'Çıkış Yap</button></div>' : '');
 
     const bell = $('.js-bell', el), np = $('.js-notifs', el), ub = $('.js-user', el), menu = $('.js-menu', el);
@@ -228,6 +229,7 @@
       $('.js-logout', menu).onclick = () => { store.set('user', false); toast('Çıkış yapıldı', 'logout'); setTimeout(() => location.reload(), 700); };
     }
   }
+  const LANG_TG = '<div class="lang-tg" data-i18n-skip><button type="button" data-lang="tr">Türkçe</button><button type="button" data-lang="en">English</button></div>';
   function setTheme(t) { THEMES.forEach((x) => { if (x[0]) document.body.classList.remove(x[0]); }); if (t) document.body.classList.add(t); store.set('theme', t); }
 
   /* ---------- footer ---------- */
@@ -239,7 +241,7 @@
       '<div><h4>Keşfet</h4><a href="kesfet.html?tur=film">Filmler</a><a href="kesfet.html?tur=dizi">Diziler</a><a href="trendler.html">Trendler</a><a href="takvim.html">Yayın Takvimi</a><a href="koleksiyonlar.html">Koleksiyonlar</a></div>' +
       '<div><h4>Topluluk</h4><a href="forum.html">Forum</a><a href="haberler.html">Haberler</a><a href="profil.html">Profilim</a><a href="kayit.html?vip=1">VIP Üyelik</a></div>' +
       '<div><h4>Kurumsal</h4><a href="iletisim.html">İletişim</a><a href="iletisim.html#sss">S.S.S.</a><a href="#">Gizlilik Politikası</a><a href="#">Kullanım Koşulları</a></div>' +
-      '<div class="copy"><span>© ' + new Date().getFullYear() + ' Cinevia — MIT lisanslı açık kaynak şablon.</span><span>Görseller ve yapım adları yalnızca demo amaçlıdır.</span></div>';
+      '<div class="copy"><span>© ' + new Date().getFullYear() + ' Cinevia — MIT lisanslı açık kaynak şablon.</span>' + LANG_TG + '<span>Görseller ve yapım adları yalnızca demo amaçlıdır.</span></div>';
   }
 
   /* ---------- genel davranışlar ---------- */
@@ -295,6 +297,12 @@
     $$('.seo').forEach((s) => { const b = $('button', s); if (b) b.onclick = () => { s.classList.toggle('open'); b.textContent = s.classList.contains('open') ? 'Daha az göster' : 'Devamını oku'; }; });
     // fragman tetikleyicileri
     document.addEventListener('click', (e) => { const t = e.target.closest('[data-trailer]'); if (t) { e.preventDefault(); trailer(t.dataset.trailer); } });
+    // dil seçici
+    const ac = $('.auth-card'); if (ac) ac.insertAdjacentHTML('beforeend', '<div style="display:flex;justify-content:center;margin-top:18px">' + LANG_TG + '</div>');
+    const L = (window.I18N && window.I18N.lang) || 'tr';
+    const markLang = () => document.querySelectorAll('[data-lang]').forEach((b) => b.classList.toggle('on', b.dataset.lang === L));
+    setTimeout(markLang, 0);
+    document.addEventListener('click', (e) => { const b = e.target.closest('[data-lang]'); if (b && window.I18N) { e.preventDefault(); window.I18N.set(b.dataset.lang); } });
     // kırık görsel yedeği
     document.addEventListener('error', (e) => { const i = e.target; if (i.tagName === 'IMG' && !i.dataset.fb) { i.dataset.fb = 1; i.style.visibility = 'hidden'; } }, true);
   }
