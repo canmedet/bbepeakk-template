@@ -1,88 +1,156 @@
-# Cinevia — Film & Dizi Portalı HTML Şablonu
+<div align="center">
 
-Karanlık temalı, kenar menülü film/dizi portalları için hazırlanmış **açık kaynak, saf HTML / CSS / JavaScript** şablonu.
-Hiçbir framework, derleme aracı veya sunucu gerektirmez — dosyaları indirip `index.html`'i açmanız yeterlidir.
+<img src="screenshots/tr/home.jpg" alt="Cinevia HTML Template" width="100%">
 
-> ⚠️ **Bu proje yalnızca bir arayüz şablonudur.** Backend, veritabanı veya gerçek video içermez. Oynatıcı alanı bir yer tutucudur;
-> tüm başlıklar, afişler ve açıklamalar yalnızca tasarımı göstermek için örnek veri olarak kullanılmıştır.
+# Cinevia — HTML Template
 
-![Anasayfa — Mavi tema (varsayılan)](screenshots/tr/home-blue.png)
+Kenar menülü, karanlık temalı bir film ve dizi portalı için hazırlanmış, saf HTML, CSS ve JavaScript ile yazılmış responsive arayüz şablonu.
 
-### Renk temaları
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Template](https://img.shields.io/badge/t%C3%BCr-HTML%20template-111111?style=flat-square)
+![Bağımlılık yok](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-111111?style=flat-square)
+![Lisans](https://img.shields.io/badge/lisans-MIT-111111?style=flat-square)
 
-| Kırmızı | Yeşil | Mor |
-| :---: | :---: | :---: |
-| ![Kırmızı](screenshots/tr/home-red.png) | ![Yeşil](screenshots/tr/home-green.png) | ![Mor](screenshots/tr/home-purple.png) |
+**[Canlı önizleme](https://mck44.github.io/cinevia-template/)**
 
-Tema, kullanıcı menüsündeki renk noktalarından canlı değiştirilir ve tarayıcıda hatırlanır. Kendi renginiz için `css/style.css` içindeki `--accent` / `--accent-2` değişkenlerini düzenleyin ya da `body.theme-xxx` sınıfıyla yeni bir tema ekleyin.
+**Türkçe** · [English](README.en.md)
 
-### Diğer sayfalar
+</div>
 
-| Dizi detayı | İzleme sayfası |
-| :---: | :---: |
-| ![Dizi detayı](screenshots/tr/detail.png) | ![İzleme sayfası](screenshots/tr/watch.png) |
-| **Keşfet** | **Mobil** |
-| ![Keşfet](screenshots/tr/explore.png) | <img src="screenshots/tr/mobile.png" alt="Mobil" width="260"> |
+---
 
-## Özellikler
+> [!IMPORTANT]
+> **Bu proje bir uygulama değil, bir arayüz şablonudur.**
+> Backend, veritabanı, kullanıcı hesabı ya da gerçek video yayını içermez. Sayfalardaki tüm içerik örnek veridir ve etkileşimler yalnızca arayüzü göstermek amacıyla tarayıcı içinde taklit edilir. Oynatıcı alanı bir yer tutucudur. Kendi projeniz için bir başlangıç noktası olarak kullanılmak üzere hazırlanmıştır.
 
-- **Portal düzeni:** sabit kenar menü (logo, canlı arama önerileri, menü, platform bölümleri, popüler türler, günün en iyileri, geri sayımlı beklenen yapımlar, çeviri durumu) + üst navigasyon
-- **Anasayfa:** otomatik geçişli hero slayt (dokunmatik kaydırma destekli), *Genel Bakış / Alfabeye Göre / Kanallar* sekmeleri, köşe kurdeleli ve rozetli afiş kartları, VIP duyuru çubuğu, hikâye tarzı fragman halkaları, izlemeye devam et, sayfalamalı son eklenenler, koleksiyonlar, platform tanıtımları, açılır SEO metni
-- **17 sayfa:** anasayfa, keşfet (filtre + ızgara/liste görünümü + sayfalama), trendler, yayın takvimi + canlı TV, film detayı, dizi detayı (sezon/bölüm), izleme sayfası, koleksiyonlar, koleksiyon detayı, haberler, haber detayı, forum, iletişim (form doğrulama), giriş, kayıt (şifre gücü), profil, 404
-- **Etkileşimler:** bildirim paneli, kullanıcı menüsü, istek listesi / favoriler, yorumlar (spoiler gizleme, beğeni, yanıt), fragman modalı, “ışıkları kapat”, sorun bildir, birlikte izle modalı, toast bildirimleri
-- **Tema rengi:** mavi (varsayılan), kırmızı, yeşil, mor — kullanıcı menüsünden canlı değiştirilebilir
-- **İki dil:** Türkçe (varsayılan) ve İngilizce — kullanıcı menüsü / footer'daki dil seçici veya `?lang=en` parametresi
-- **Durum** tarayıcının `localStorage`'ında tutulur (giriş/çıkış, listeler, yorumlar, tema, izlenen bölümler)
-- **Duyarlı tasarım:** 1280 / 1080 / 760 px kırılımları, mobilde açılır kenar menü
-- Harici kaynak yok: ikonlar satır içi SVG, favicon data-URI, sistem fontları
+## Hakkında
 
-## Hızlı başlangıç
+Bu şablon, kenar menü ve üst menüden oluşan klasik portal düzenindeki bir film ve dizi sitesinin arayüzünü masaüstü ve mobil uyumlu statik sayfalar olarak sunar.
+
+Şablonda neler var:
+
+- Bir film ve dizi portalında ihtiyaç duyulan ekranları kapsayan **17 statik HTML sayfası**
+- Ortak bir stil dosyası ve tekrar kullanılabilir arayüz bileşenleri
+- Dört renk teması: mavi (varsayılan), kırmızı, yeşil ve mor
+- İki dil: Türkçe (varsayılan) ve İngilizce — kullanıcı menüsü / footer'daki dil seçici veya `?lang=en` parametresi
+- Masaüstü, tablet ve mobil uyumlu düzen (mobilde açılır kenar menü)
+- Arayüzün nasıl çalışacağını gösteren örnek veri ve JavaScript etkileşimleri
+
+Şablonda neler yok:
+
+- Sunucu, API veya veritabanı
+- Gerçek kayıt, giriş ve kimlik doğrulama
+- Video oynatma (oynatıcı alanı yalnızca arayüzdür)
+- Harici kaynak: ikonlar satır içi SVG, favicon data-URI, yazı tipleri sistem fontlarıdır
+
+## Ekran görüntüleri
+
+| Kırmızı tema | Yeşil tema | Mor tema |
+|:---:|:---:|:---:|
+| ![Kırmızı tema](screenshots/tr/home-red.jpg) | ![Yeşil tema](screenshots/tr/home-green.jpg) | ![Mor tema](screenshots/tr/home-purple.jpg) |
+
+| Dizi detayı | Keşfet |
+|:---:|:---:|
+| ![Dizi detayı](screenshots/tr/detail.jpg) | ![Keşfet](screenshots/tr/explore.jpg) |
+| **İzleme sayfası** | **Trendler** |
+| ![İzleme sayfası](screenshots/tr/watch.jpg) | ![Trendler](screenshots/tr/trending.jpg) |
+| **Yayın takvimi** | **Giriş** |
+| ![Yayın takvimi](screenshots/tr/schedule.jpg) | ![Giriş](screenshots/tr/signin.jpg) |
+
+<div align="center">
+<img src="screenshots/tr/mobile.jpg" alt="Mobil görünüm" width="720">
+</div>
+
+## Sayfalar
+
+| Sayfa | Dosya | İçerik |
+|---|---|---|
+| Anasayfa | `index.html` | Hero slayt, sekmeler, VIP duyurusu, fragman halkaları, izlemeye devam et, son eklenenler, koleksiyonlar, SEO metni |
+| Keşfet | `kesfet.html` | Arama, filtreler, tür çipleri, ızgara / liste görünümü, sayfalama |
+| Trendler | `trendler.html` | Günlük / haftalık / aylık sıralama listesi |
+| Yayın takvimi | `takvim.html` | 7 günlük yayın takvimi, hatırlatıcı, canlı TV |
+| Film detayı | `film.html` | Künye, puan, oyuncular, benzer yapımlar, yorumlar |
+| Dizi detayı | `dizi.html` | Sezon / bölüm listesi, oyuncular, yorumlar |
+| İzleme sayfası | `izle.html` | Oynatıcı alanı, kaynak seçimi, bölüm listesi, ışıkları kapat, sorun bildir |
+| Koleksiyonlar | `koleksiyonlar.html`, `koleksiyon.html` | Koleksiyon listesi, oluşturma ve detay |
+| Haberler | `haberler.html`, `haber.html` | Haber listesi, etiket filtresi, haber detayı |
+| Forum | `forum.html` | Kategoriler, popüler konular, yeni konu |
+| İletişim | `iletisim.html` | Form doğrulama, iletişim bilgileri, SSS |
+| Giriş ve kayıt | `giris.html`, `kayit.html` | Form ekranları, şifre gücü göstergesi |
+| Profil | `profil.html` | İstek listesi, favoriler, izleme geçmişi, ayarlar |
+| Hata sayfası | `404.html` | Sayfa bulunamadı |
+
+## Arayüz bileşenleri
+
+Sayfalarda kullanılan bileşenler `css/style.css` ve `js/ui.js` içinde ortak olarak tanımlıdır:
+
+- Kenar menü (canlı arama önerileri, platform bölümleri, günün en iyileri, geri sayımlı beklenen yapımlar), üst menü ve footer
+- Hero slayt, yatay kaydırmalı satırlar, kurdeleli ve rozetli afiş kartları, geniş kartlar
+- Sekmeler, çipler, etiketler, sayfalama, sıralama listesi
+- Form alanları, açılır listeler, onay kutuları, şifre gücü göstergesi
+- Bildirim paneli, kullanıcı menüsü, modal ve bildirim (toast)
+- Yorumlar (spoiler gizleme, beğeni, yanıt) ve oynatıcı alanı
+
+## Kullanım
+
+Kurulum gerektirmez; `index.html` dosyası doğrudan tarayıcıda açılabilir.
 
 ```bash
 git clone https://github.com/mck44/cinevia-template.git
 cd cinevia-template
-# index.html dosyasını tarayıcıda açın — ya da basit bir sunucu ile:
-npx serve .      # veya: python -m http.server
 ```
 
-## Klasör yapısı
+Yerel sunucu ile çalıştırmak için:
+
+```bash
+python -m http.server 8080
+```
+
+Proje göreceli yollar kullandığı için GitHub Pages veya herhangi bir statik barındırma hizmetinde ek ayar olmadan yayınlanabilir.
+
+## Kendi projenize uyarlama
+
+| Ne değiştirilecek | Nerede |
+|---|---|
+| Örnek film, dizi, haber ve forum verileri | `js/data.js` |
+| Marka adı ve logo | `js/ui.js` → `Cine<b>via</b>`, `js/icons.js` → `IC.logo` |
+| Renkler ve ölçüler | `css/style.css` başındaki değişkenler (`--accent`, `--accent-2`, `--side-w`, `--top-h`) |
+| Menü öğeleri | `js/ui.js` → `MENU`, `MENU2`, `PLATFORM_MENU`, `TOPNAV` |
+| Header, kenar menü, footer ve ortak bileşenler | `js/ui.js` |
+| Çeviriler | `js/lang-en.js` (birebir metinler + kalıp kuralları); yeni dil için aynı yapıda `lang-xx.js` ekleyin |
+| Sayfaya özel davranışlar | `js/pages.js` |
+
+Gerçek bir ürüne dönüştürmek için örnek verinin bir API ile, tarayıcı depolamasının bir backend ile, `izle.html` içindeki `#player` alanının da bir `<video>` elemanı veya lisanslı bir oynatıcıyla değiştirilmesi gerekir.
+
+> Kullanıcı işlemleri (istek listesi, favoriler, yorumlar, tema, dil vb.) yalnızca `localStorage` üzerinde saklanır. Örnek veriler **Profil → Ayarlar → Demo verilerini sıfırla** ile sıfırlanabilir.
+
+## Proje yapısı
 
 ```
 cinevia-template/
-├── index.html, kesfet.html, trendler.html, takvim.html, film.html, dizi.html, izle.html,
-│   koleksiyonlar.html, koleksiyon.html, haberler.html, haber.html, forum.html,
-│   iletisim.html, giris.html, kayit.html, profil.html, 404.html
-├── css/style.css      # tüm tasarım sistemi (CSS değişkenleri, bileşenler, responsive)
-├── js/icons.js        # satır içi SVG ikon seti (window.IC)
-├── js/data.js         # örnek veri (window.DB) — kendi API'nizle değiştirin
-├── js/i18n.js         # hafif çeviri katmanı (dil seçimi, sözlük + kurallar)
-├── js/lang-en.js      # İngilizce sözlük
-├── js/pages.js        # sayfaya özel scriptler (body[data-page])
-├── js/ui.js           # sidebar, topbar, footer, bileşenler, modal, toast, localStorage
-├── assets/img/        # örnek görseller
-└── screenshots/
+├── *.html                 Şablon sayfaları
+├── css/style.css          Tasarım değişkenleri, bileşenler, responsive kurallar
+├── js/
+│   ├── icons.js           SVG ikon seti
+│   ├── data.js            Örnek içerik verisi
+│   ├── i18n.js            Hafif çeviri katmanı (dil seçimi)
+│   ├── lang-en.js         İngilizce sözlük
+│   ├── pages.js           Sayfaya özel scriptler
+│   └── ui.js              Ortak bileşenler, kenar menü, üst menü, footer
+├── assets/img/            Örnek görseller
+└── screenshots/           README görselleri
 ```
 
-## Özelleştirme
-
-| Ne? | Nerede? |
-| --- | --- |
-| Marka adı / logo | `js/ui.js` içindeki `Cine<b>via</b>` ve `js/icons.js` → `IC.logo` |
-| Vurgu rengi | `css/style.css` → `:root { --accent; --accent-2 }` (ör. `#ba0000`) |
-| Menü öğeleri | `js/ui.js` → `MENU`, `MENU2`, `PLATFORM_MENU`, `TOPNAV` |
-| İçerik | `js/data.js` → `titles`, `news`, `collections`, `forum` … |
-| Çeviriler | `js/lang-en.js` → `I.dict` (birebir metinler) ve `I.rules` (kalıplar); yeni dil için aynı yapıda `lang-xx.js` ekleyin |
-| Kenar menü genişliği / üst bar yüksekliği | `--side-w`, `--top-h`, `--maxw` |
-
-### Gerçek veriye bağlamak
-`window.DB` nesnesini bir `fetch()` çağrısıyla doldurup ardından `ui.js`'i yükleyebilir ya da sayfa scriptlerini kendi şablon motorunuza (PHP, Laravel Blade, Django, Next.js vb.) taşıyabilirsiniz. Oynatıcı için `izle.html` içindeki `#player` alanına kendi `<video>` etiketinizi veya lisanslı oynatıcı kodunuzu yerleştirin.
-
 ## Tarayıcı desteği
-Chrome, Edge, Firefox ve Safari'nin güncel sürümleri.
 
-## Lisans ve notlar
-- Kod **MIT** lisanslıdır — bkz. [LICENSE](LICENSE).
-- `assets/img` içindeki afiş ve görseller yalnızca demo amaçlıdır ve ilgili hak sahiplerine aittir; yayına almadan önce kendi görsellerinizle değiştirin.
-- Şablonu yalnızca yayın hakkına sahip olduğunuz içerikler için kullanın.
+Chrome, Edge, Safari ve Firefox'un güncel sürümleri; mobilde iOS Safari ve Android Chrome.
 
-[English README](README.en.md)
+## Lisans
+
+Kod [MIT lisansı](LICENSE) ile dağıtılmaktadır.
+
+## Yasal uyarı
+
+Bu şablon eğitim ve portfolyo amaçlıdır. Örnek olarak kullanılan afiş, görsel ve içerik adları ilgili hak sahiplerine aittir. Şablon kendi projenizde kullanılacaksa bu görsellerin kendi içeriklerinizle değiştirilmesi ve yalnızca yayın hakkına sahip olduğunuz içeriklerin kullanılması gerekir.

@@ -1,65 +1,156 @@
-# Cinevia — Movie & TV Portal HTML Template
+<div align="center">
 
-An **open-source, plain HTML / CSS / JavaScript** template for dark, sidebar-based movie & TV streaming portals.
-No frameworks, build tools or servers — just open `index.html`.
+<img src="screenshots/en/home.jpg" alt="Cinevia HTML Template" width="100%">
 
-> ⚠️ **This is a UI template only.** It has no backend, database or real video. The player is a placeholder and
-> all titles, posters and descriptions are sample data used to showcase the design.
+# Cinevia — HTML Template
 
-![Home — Blue theme (default)](screenshots/en/home-blue.png)
+A responsive interface template for a dark, sidebar-based movie and TV portal, written in plain HTML, CSS and JavaScript.
 
-### Color themes
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Template](https://img.shields.io/badge/type-HTML%20template-111111?style=flat-square)
+![No dependencies](https://img.shields.io/badge/dependencies-none-111111?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)
 
-| Red | Green | Purple |
-| :---: | :---: | :---: |
-| ![Red](screenshots/en/home-red.png) | ![Green](screenshots/en/home-green.png) | ![Purple](screenshots/en/home-purple.png) |
+**[Live preview](https://mck44.github.io/cinevia-template/?lang=en)**
 
-Switch themes live from the color dots in the user menu (remembered in the browser). For your own color, edit `--accent` / `--accent-2` in `css/style.css` or add a new `body.theme-xxx` class.
+[Türkçe](README.md) · **English**
 
-### More pages
+</div>
 
-| Series detail | Watch page |
-| :---: | :---: |
-| ![Series detail](screenshots/en/detail.png) | ![Watch page](screenshots/en/watch.png) |
-| **Explore** | **Mobile** |
-| ![Explore](screenshots/en/explore.png) | <img src="screenshots/en/mobile.png" alt="Mobile" width="260"> |
+---
 
-## Features
+> [!IMPORTANT]
+> **This is an interface template, not an application.**
+> It includes no backend, database, user accounts or real video streaming. All content is sample data, and interactions are simulated in the browser only to demonstrate the UI. The player area is a placeholder. It is intended as a starting point for your own project.
 
-- **Portal layout:** sticky sidebar (logo, live search suggestions, menu, platform sections, popular genres, top 10 of the day, upcoming titles with countdowns, subtitle progress) + top navigation
-- **Home:** auto-rotating hero slider (swipe support), *Overview / A–Z / Channels* tabs, poster cards with corner ribbons and badges, VIP notice bar, story-style trailer rings, continue watching, paginated latest additions, collections, platform promos, expandable SEO text
-- **17 pages:** home, explore (filters + grid/list + pagination), trending, schedule + live TV, movie detail, series detail (seasons/episodes), watch page, collections, collection detail, news, article, forum, contact (validation), login, register (password strength), profile, 404
-- **Interactions:** notifications panel, user menu, watchlist / favorites, comments (spoiler blur, likes, replies), trailer modal, “lights off”, report issue, watch-together modal, toasts
-- **Accent themes:** blue (default), red, green, purple — switchable live from the user menu
-- **Two languages:** Turkish (default) and English — use the language switch in the user menu / footer, or the `?lang=en` parameter
-- **State** persisted in `localStorage` (login, lists, comments, theme, watched episodes)
-- **Responsive:** 1280 / 1080 / 760 px breakpoints, off-canvas sidebar on mobile
-- No external requests: inline SVG icons, data-URI favicon, system fonts
+## About
 
-## Quick start
+This template provides the interface of a movie and TV site with the classic portal layout — a sidebar plus a top navigation bar — as responsive static pages for desktop and mobile.
+
+What's included:
+
+- **17 static HTML pages** covering the screens a movie & TV portal typically needs
+- A shared stylesheet and reusable UI components
+- Four color themes: blue (default), red, green and purple
+- Two languages: Turkish (default) and English — language switch in the user menu / footer, or the `?lang=en` parameter
+- Responsive layout for desktop, tablet and mobile (off-canvas sidebar on mobile)
+- Sample data and JavaScript interactions that show how the interface behaves
+
+What's not included:
+
+- A server, API or database
+- Real sign-up, sign-in or authentication
+- Video playback (the player area is UI only)
+- External resources: icons are inline SVG, the favicon is a data URI and fonts are system fonts
+
+## Screenshots
+
+| Red theme | Green theme | Purple theme |
+|:---:|:---:|:---:|
+| ![Red theme](screenshots/en/home-red.jpg) | ![Green theme](screenshots/en/home-green.jpg) | ![Purple theme](screenshots/en/home-purple.jpg) |
+
+| Series details | Explore |
+|:---:|:---:|
+| ![Series details](screenshots/en/detail.jpg) | ![Explore](screenshots/en/explore.jpg) |
+| **Watch page** | **Trending** |
+| ![Watch page](screenshots/en/watch.jpg) | ![Trending](screenshots/en/trending.jpg) |
+| **Release schedule** | **Sign in** |
+| ![Release schedule](screenshots/en/schedule.jpg) | ![Sign in](screenshots/en/signin.jpg) |
+
+<div align="center">
+<img src="screenshots/en/mobile.jpg" alt="Mobile view" width="720">
+</div>
+
+## Pages
+
+| Page | File | Contents |
+|---|---|---|
+| Home | `index.html` | Hero slider, tabs, VIP notice, trailer rings, continue watching, latest additions, collections, SEO text |
+| Explore | `kesfet.html` | Search, filters, genre chips, grid / list view, pagination |
+| Trending | `trendler.html` | Daily / weekly / monthly ranking |
+| Release schedule | `takvim.html` | 7-day schedule, reminders, live TV |
+| Movie details | `film.html` | Credits, rating, cast, similar titles, comments |
+| Series details | `dizi.html` | Season / episode list, cast, comments |
+| Watch page | `izle.html` | Player area, source picker, episode list, lights off, report issue |
+| Collections | `koleksiyonlar.html`, `koleksiyon.html` | Collection list, creation and details |
+| News | `haberler.html`, `haber.html` | News list, tag filter, article page |
+| Forum | `forum.html` | Categories, popular topics, new topic |
+| Contact | `iletisim.html` | Form validation, contact details, FAQ |
+| Sign in & sign up | `giris.html`, `kayit.html` | Form screens, password strength meter |
+| Profile | `profil.html` | Watchlist, favorites, watch history, settings |
+| Error page | `404.html` | Page not found |
+
+## UI components
+
+Components used across the pages are defined in `css/style.css` and `js/ui.js`:
+
+- Sidebar (live search suggestions, platform sections, top of the day, upcoming titles with countdowns), top navigation and footer
+- Hero slider, horizontally scrolling rows, poster cards with ribbons and badges, wide cards
+- Tabs, chips, tags, pagination, ranking list
+- Form fields, selects, checkboxes, password strength meter
+- Notifications panel, user menu, modal and toast
+- Comments (spoiler blur, likes, replies) and the player area
+
+## Usage
+
+No installation needed; open `index.html` directly in your browser.
 
 ```bash
 git clone https://github.com/mck44/cinevia-template.git
 cd cinevia-template
-# open index.html, or serve it:
-npx serve .      # or: python -m http.server
 ```
 
-## Customisation
+To run it with a local server:
 
-| What | Where |
-| --- | --- |
-| Brand / logo | `Cine<b>via</b>` in `js/ui.js`, `IC.logo` in `js/icons.js` |
-| Accent color | `css/style.css` → `--accent`, `--accent-2` |
-| Menus | `MENU`, `MENU2`, `PLATFORM_MENU`, `TOPNAV` in `js/ui.js` |
-| Content | `js/data.js` |
-| Translations | `js/lang-en.js` |
+```bash
+python -m http.server 8080
+```
 
-The source strings are Turkish; English is provided by `js/i18n.js` + `js/lang-en.js` (exact-match dictionary plus pattern rules). Add another language by creating a `lang-xx.js` file with the same structure.
+Since the project uses relative paths, it can be published on GitHub Pages or any static host without extra configuration.
 
-## License & notes
-- Code is **MIT** licensed — see [LICENSE](LICENSE).
-- Images in `assets/img` are for demo purposes only and belong to their respective owners; replace them before going live.
-- Only use the template for content you have the rights to distribute.
+## Adapting it to your project
 
-[Türkçe README](README.md)
+| What to change | Where |
+|---|---|
+| Sample movie, series, news and forum data | `js/data.js` |
+| Brand name and logo | `js/ui.js` → `Cine<b>via</b>`, `js/icons.js` → `IC.logo` |
+| Colors and sizes | Variables at the top of `css/style.css` (`--accent`, `--accent-2`, `--side-w`, `--top-h`) |
+| Menu items | `js/ui.js` → `MENU`, `MENU2`, `PLATFORM_MENU`, `TOPNAV` |
+| Header, sidebar, footer and shared components | `js/ui.js` |
+| Translations | `js/lang-en.js` (exact strings + pattern rules); add a `lang-xx.js` with the same structure for another language |
+| Page-specific behaviour | `js/pages.js` |
+
+To turn it into a real product, replace the sample data with an API, browser storage with a backend, and the `#player` area in `izle.html` with a `<video>` element or a licensed player.
+
+> User actions (watchlist, favorites, comments, theme, language, etc.) are stored only in `localStorage`. Sample data can be reset via **Profile → Settings → Reset demo data**.
+
+## Project structure
+
+```
+cinevia-template/
+├── *.html                 Template pages
+├── css/style.css          Design variables, components, responsive rules
+├── js/
+│   ├── icons.js           SVG icon set
+│   ├── data.js            Sample content data
+│   ├── i18n.js            Lightweight translation layer (language switch)
+│   ├── lang-en.js         English dictionary
+│   ├── pages.js           Page-specific scripts
+│   └── ui.js              Shared components, sidebar, top navigation, footer
+├── assets/img/            Sample images
+└── screenshots/           README images
+```
+
+## Browser support
+
+Latest versions of Chrome, Edge, Safari and Firefox; iOS Safari and Android Chrome on mobile.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+## Disclaimer
+
+This template is intended for educational and portfolio purposes. The posters, images and title names used as samples belong to their respective owners. If you use this template in your own project, replace these images with your own content and only use content you have the rights to distribute.
