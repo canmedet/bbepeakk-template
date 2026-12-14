@@ -13,7 +13,7 @@ Kenar menülü, karanlık temalı bir film ve dizi portalı için hazırlanmış
 ![Bağımlılık yok](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-111111?style=flat-square)
 ![Lisans](https://img.shields.io/badge/lisans-MIT-111111?style=flat-square)
 
-**[Canlı önizleme](https://mck44.github.io/cinevia-template/)**
+**[Canlı önizleme](https://canmedet.github.io/cinevia-template/)**
 
 **Türkçe** · [English](README.en.md)
 
@@ -98,7 +98,7 @@ Sayfalarda kullanılan bileşenler `css/style.css` ve `js/ui.js` içinde ortak o
 Kurulum gerektirmez; `index.html` dosyası doğrudan tarayıcıda açılabilir.
 
 ```bash
-git clone https://github.com/mck44/cinevia-template.git
+git clone https://github.com/canmedet/cinevia-template.git
 cd cinevia-template
 ```
 

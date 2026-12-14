@@ -13,7 +13,7 @@ A responsive interface template for a dark, sidebar-based movie and TV portal, w
 ![No dependencies](https://img.shields.io/badge/dependencies-none-111111?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)
 
-**[Live preview](https://mck44.github.io/cinevia-template/?lang=en)**
+**[Live preview](https://canmedet.github.io/cinevia-template/?lang=en)**
 
 [Türkçe](README.md) · **English**
 
@@ -98,7 +98,7 @@ Components used across the pages are defined in `css/style.css` and `js/ui.js`:
 No installation needed; open `index.html` directly in your browser.
 
 ```bash
-git clone https://github.com/mck44/cinevia-template.git
+git clone https://github.com/canmedet/cinevia-template.git
 cd cinevia-template
 ```
 
