@@ -13,7 +13,7 @@ A responsive interface template for a dark, sidebar-based movie and TV portal, w
 ![No dependencies](https://img.shields.io/badge/dependencies-none-111111?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)
 
-**[Live preview](https://canmedet.github.io/cinevia-template/?lang=en)**
+**[Live preview](https://canmedet.github.io/bbepeakk-template/?lang=en)**
 
 [Türkçe](README.md) · **English**
 
@@ -98,8 +98,8 @@ Components used across the pages are defined in `css/style.css` and `js/ui.js`:
 No installation needed; open `index.html` directly in your browser.
 
 ```bash
-git clone https://github.com/canmedet/cinevia-template.git
-cd cinevia-template
+git clone https://github.com/canmedet/bbepeakk-template.git
+cd bbepeakk-template
 ```
 
 To run it with a local server:
@@ -129,7 +129,7 @@ To turn it into a real product, replace the sample data with an API, browser sto
 ## Project structure
 
 ```
-cinevia-template/
+bbepeakk-template/
 ├── *.html                 Template pages
 ├── css/style.css          Design variables, components, responsive rules
 ├── js/
